@@ -1,5 +1,5 @@
 import Image from "next/image";
-// import RegisterButton from "./RegisterButton";
+import RegisterButton from "./RegisterButton";
 
 export default function About() {
   return (
@@ -109,7 +109,7 @@ export default function About() {
               be comfortable on blue runs.
             </p>
             <div className="flex justify-center">
-              {/* <RegisterButton /> */}
+              <RegisterButton />
             </div>
           </div>
         </div>
