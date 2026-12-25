@@ -374,7 +374,7 @@ export default function Register(): JSX.Element {
                   I am aware that participants are expected to be able to confidently ski a blue run.
                 </label>
               </div>
-              */}
+              
 
               {/* SAILING-SPECIFIC — not needed for the BBQ. Remove once event passes.
               <div className="flex items-start">
