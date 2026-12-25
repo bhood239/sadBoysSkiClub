@@ -213,7 +213,6 @@ export default function Register(): JSX.Element {
                 Session Information
               </h2>
 
-              {/* SKI-SPECIFIC — commented out for the sailing session. Restore for ski sessions.
               <div>
                 <label htmlFor="ability" className="block text-sm font-medium text-gray-700 mb-1">
                   Ski Ability Level
@@ -229,7 +228,6 @@ export default function Register(): JSX.Element {
                   <option value="expert">Expert (Double blacks/Off-piste)</option>
                 </select>
               </div>
-              */}
 
               {/* SAILING-SPECIFIC — not needed for the BBQ. Remove once event passes.
               <div>
@@ -255,14 +253,13 @@ export default function Register(): JSX.Element {
                 </label>
                 <div className="grid grid-cols-1 gap-4">
                   {[
-                    // SKI-SPECIFIC dates — commented out for the sailing session. Restore for ski sessions.
-                    // { id: "feb8", label: "Sunday, February 8 - Full" },
-                    // { id: "mar6", label: "Friday, March 6" },
-                    // { id: "apr12", label: "Sunday, April 12" },
+                    { id: "jan8", label: "Friday, January 8" },
+                    { id: "feb21", label: "Sunday, February 21" },
+                    { id: "mar12", label: "Friday, March 12" },
                     {
-                      id: "oct2Meeting",
+                      id: "apr18",
                       label:
-                        "Strategic Planning Meeting — Friday, October 2 · 12-3 PM",
+                        "Sunday, April 18",
                     },
                   ].map((date) => (
                     <div key={date.id} className="relative">
@@ -352,7 +349,6 @@ export default function Register(): JSX.Element {
                 Required Agreements
               </h3>
 
-              {/* SKI-SPECIFIC agreements — commented out for the sailing session. Restore for ski sessions.
               <div className="flex items-start">
                 <input
                   type="checkbox"
