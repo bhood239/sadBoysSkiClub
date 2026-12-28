@@ -214,7 +214,10 @@ export default function Register(): JSX.Element {
               </h2>
 
               <div>
-                <label htmlFor="ability" className="block text-sm font-medium text-gray-700 mb-1">
+                <label
+                  htmlFor="ability"
+                  className="block text-sm font-medium text-gray-700 mb-1"
+                >
                   Ski Ability Level
                 </label>
                 <select
@@ -225,8 +228,30 @@ export default function Register(): JSX.Element {
                   <option value="beginner">Beginner (Green runs)</option>
                   <option value="intermediate">Intermediate (Blue runs)</option>
                   <option value="advanced">Advanced (Black diamonds)</option>
-                  <option value="expert">Expert (Double blacks/Off-piste)</option>
+                  <option value="expert">
+                    Expert (Double blacks/Off-piste)
+                  </option>
                 </select>
+              </div>
+              <div>
+                <label
+                  htmlFor="skiPass"
+                  className="block text-sm font-medium text-gray-700 mb-1"
+                >
+                  Do you have a ski pass?
+                </label>
+                <select
+                  name="skiPass"
+                  id="skiPass"
+                  className="w-full border-gray-300 rounded-md shadow-sm focus:ring-slate-500 focus:border-slate-500 p-2.5 border bg-white"
+                >
+                  <option value="yes">Yes, I have my own pass</option>
+                  <option value="no">No, I will need one provided</option>
+                </select>
+                <p className="text-xs text-gray-500 mt-1">
+                  A ski pass will be provided for participants who do not have
+                  one.
+                </p>
               </div>
 
               {/* SAILING-SPECIFIC — not needed for the BBQ. Remove once event passes.
@@ -258,8 +283,7 @@ export default function Register(): JSX.Element {
                     { id: "mar12", label: "Friday, March 12" },
                     {
                       id: "apr18",
-                      label:
-                        "Sunday, April 18",
+                      label: "Sunday, April 18",
                     },
                   ].map((date) => (
                     <div key={date.id} className="relative">
@@ -358,7 +382,8 @@ export default function Register(): JSX.Element {
                   className="mt-1 h-4 w-4 text-slate-600 border-gray-300 rounded focus:ring-slate-500"
                 />
                 <label htmlFor="aware" className="ml-3 text-sm text-gray-700">
-                  I am aware that participants are expected to have a ski pass, skis, and ski gear.
+                  I am aware that participants are expected to have skis and ski
+                  gear.
                 </label>
               </div>
 
@@ -370,11 +395,14 @@ export default function Register(): JSX.Element {
                   required
                   className="mt-1 h-4 w-4 text-slate-600 border-gray-300 rounded focus:ring-slate-500"
                 />
-                <label htmlFor="ski_ability_check" className="ml-3 text-sm text-gray-700">
-                  I am aware that participants are expected to be able to confidently ski a blue run.
+                <label
+                  htmlFor="ski_ability_check"
+                  className="ml-3 text-sm text-gray-700"
+                >
+                  I am aware that participants are expected to be able to
+                  confidently ski a blue run.
                 </label>
               </div>
-              
 
               {/* SAILING-SPECIFIC — not needed for the BBQ. Remove once event passes.
               <div className="flex items-start">

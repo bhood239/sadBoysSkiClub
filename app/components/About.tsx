@@ -104,8 +104,8 @@ export default function About() {
             </h3>
             <p className="text-base md:text-lg opacity-90 leading-relaxed mb-8">
               Sessions start at 10 AM (4 hours duration). Participants must
-              provide their own pass and gear.
-              <strong> This is not a ski lesson</strong> — participants should
+              provide their own gear - we can provide a ski pass if needed.
+              <strong> This is not a ski lesson</strong> - participants should
               be comfortable on blue runs.
             </p>
             <div className="flex justify-center">
